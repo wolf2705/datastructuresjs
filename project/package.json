@@ -1,0 +1,13 @@
+{
+  "name": "datastructuresjs",
+  "version": "0.0.1",
+  "author": "Luis De Jesus",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^30.4.2"
+  }
+}
